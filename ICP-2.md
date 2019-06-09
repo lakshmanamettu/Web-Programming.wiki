@@ -5,6 +5,8 @@
 
 [Documentation Link here](https://github.com/lakshmanamettu/Web-Programming/tree/master/ICP'S/Icp-2/Documentation)
 
+[Video Link Here](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=895cf089-20f0-4645-af50-aa67000d1084)
+
 ### Use Case Task: Building a basic calculator to perform all arithmetic operations using javascript,html,css.
 * The source code for this is given in source code link.
 * The corresponding output snippet is given below.
