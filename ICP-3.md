@@ -7,7 +7,8 @@
 ### Name:Lakshmana Kumar Mettu
 ### Class ID:11
 ### Introduction:This ICP is about to learn object oriented JavaScript along with jQuery.
-### Programming Elements: javascript2, jQuery
+### Programming Elements: javascript2, jQuery,html5,css
+### Tools Required: Jetbrains-webstorm
 ### Objective-1:Using JavaScript and jQuery to select a color by typing it in the text box or picking it from a given set of colors.
 * I have developed normal html page for this ,shown below.
 ![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-3/Documentation/code1.1.JPG)
@@ -58,6 +59,37 @@
 * Output:
 
 ![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-3/Documentation/todolistoutput.JPG)
+
+### Objective-4:Using Hangman use case to provide hint to the user in form of picture.
+* The html page for hangman.js is given here.
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-3/Documentation/code4.1.JPG)
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-3/Documentation/code4.2.JPG)
+
+* Javascript page to provide hint in the form of picture for hangman.js are shown below along with comments for code snippets.
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-3/Documentation/code4.3.JPG)
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-3/Documentation/code4.4.JPG)
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-3/Documentation/code4.5.JPG)
+
+* Output for hangman.js:
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-3/Documentation/hangmanoutput.JPG)
+
+### Objective-4.1(Using Hangman API obtaining the given word):
+
+* The code snippets for hangman API using jquery,java script and html to provide word using hint shown below.
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-3/Documentation/code4.1.1.JPG)
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-3/Documentation/code4.1.2.JPG)
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-3/Documentation/code4.1.3.JPG)
+
+* Output for hangman API:
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-3/Documentation/hangmanapioutput.JPG)
+
+### Conclusion:
+* Hence I got insights about to develop web pages using jquery and java script.
+
 
 
 
