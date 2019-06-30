@@ -18,7 +18,7 @@
 * Understanding how to create mean stack application through local-host.
 * Created database name Library and connected to database using mongodb url.
 * Collection name as books created in library database.
-* Corrosponding code snippets for update and delete functionalities have shown below along with the output snippets.
+* Corresponding code snippets for update and delete functionalities have shown below along with the output snippets.
 
 1. Connection to Mongo DB.
 
