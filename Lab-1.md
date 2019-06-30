@@ -14,6 +14,8 @@
 ### Platform Required:
 * JetBrains-Webstorm
 
+[Lab Video](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7bc4ceb8-a9fd-4263-a7b7-aa7c01450e29)
+
 ### Objective-1:
 * Create a MOOC web application which will render below details in different web pages.
 * This web application has login page as user as well as guest.
