@@ -1,5 +1,8 @@
 ### Name: Lakshmana Kumar Mettu
 ### Class ID:11
+
+[Lab Video Link Here](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7bc4ceb8-a9fd-4263-a7b7-aa7c01450e29)
+
 ### Introduction:
 * This lab is about to get idea about all the elements such are html,css,angularjs and also making every page as responsive using bootstrap elements.
 
@@ -13,8 +16,6 @@
 
 ### Platform Required:
 * JetBrains-Webstorm
-
-[Lab Video](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7bc4ceb8-a9fd-4263-a7b7-aa7c01450e29)
 
 ### Objective-1:
 * Create a MOOC web application which will render below details in different web pages.
