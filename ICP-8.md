@@ -3,7 +3,7 @@
 
 [ LOGIN APP VIDEO LINK HERE](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f69ffedd-6bcb-4054-bba1-aa8201511017)
 
-### Intoduction:
+### Introduction:
 * This ICP is to introduce android elements and building simple android applications.
 ### Programming elements and Tools required:
 * Android Studio
@@ -31,7 +31,7 @@
 
 ![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-8/Documentation/code1.4.JPG)
 
-* Finally I was created a emulator and run the file successfully and also tested in my android mobile.
+* Finally I was created an emulator and run the file successfully and also tested in my android mobile.
 * Output Snippets for login application are shown here.
 
 ![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-8/Documentation/O1.1.JPG) 
