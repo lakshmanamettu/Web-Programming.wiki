@@ -9,13 +9,13 @@
 ### Programming elements:
 * Android Studio
 * Android Emulator
-### Objecctive:
+### Objective:
 * The main objective of this task are given below.
 1. The main activity has to show list of earthquakes using USGS Earthquake API.
-2. And when user click on any earthquake info it will redirect to corresponding ur in USGS website.
+2. And when user click on any earthquake info it will redirect to corresponding URL in USGS website.
 * It has four Activities.
 1. Earthquake.java 
-* Defines the required information using get request for location,time,magnitude,and  get request to obtain the url.
+* Defines the required information using get request for location,time,magnitude,and  get request to obtain the URL.
 * Code snippets for Earthquake.java is given below.
 
 ![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-10/Documentation/c1.JPG)
@@ -68,7 +68,7 @@
 ![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-10/Documentation/o3.JPG)
 
 ### Conclusion:
-* Hence Using this application learnt how to fetch the json data using API's and also handling erros using async task along with parsing json data.
+* Hence Using this application learnt how to fetch the json data using API's and also handling errors using async task along with parsing json data.
 
 
  
