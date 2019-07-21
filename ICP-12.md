@@ -141,6 +141,10 @@
 
 ![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-12/Documentation/o2.6.JPG)
 
+* Firebase Storing Images
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-12/Documentation/firebaseop.JPG)
+
 ### Conclusion:
 
 * Hence Using this ICP ,learnt about real database applications in android and usage of android elements like camera and also modification of details in real time database.
