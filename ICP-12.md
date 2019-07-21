@@ -143,6 +143,8 @@
 
 * Firebase Storing Images
 
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-12/Documentation/firebase.JPG)
+
 ![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-12/Documentation/firebaseop.JPG)
 
 ### Conclusion:
