@@ -63,6 +63,10 @@
 
 ![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-12/Documentation/o1.5.JPG)
 
+* Employee also having delete and update features.
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-12/Documentation/o1.8.JPG)
+
 * Updated from hello to hello123 in firstname and stored in database.
 
 ![](https://github.com/lakshmanamettu/Web-Programming/blob/master/ICP'S/ICP-12/Documentation/o1.6.JPG)
