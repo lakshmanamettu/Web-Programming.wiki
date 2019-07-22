@@ -111,6 +111,83 @@
 
 ![](https://github.com/lakshmanamettu/Web-Programming/blob/master/Lab-2/Documentation/o1.9.JPG)
 
+### Task-2:
+### Objective:
+* To design an android application
+* It has normal login and signup
+* It also has social login like facebook, gmail etc
+* It should display the user details like DOB,mail,location etc in the welcome page.
+* It has logout button
+### Approaches and Workflow:
+* Coming to the code part it has two activities.
+1. MainActivity.java
+2. HomeActivity.java
+* Mainactivity has normal login button,user login with their given username and password.
+* It also has social logins gmail and facebook oauth.
+* Using Json parser facebook details are validated
+* And by googleAPI oauth class gmail credentials are validated.
+* If user enters wrong user name or password It shows wrong credentials.
+* The corresponding code snippets are shown below.
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/Lab-2/Documentation/c2.1.JPG) 
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/Lab-2/Documentation/c2.2.JPG)
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/Lab-2/Documentation/c2.3.JPG)
+
+* Validating the credentials
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/Lab-2/Documentation/c2.4.JPG)
+
+* Gmail login implementation
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/Lab-2/Documentation/c2.5.JPG)
+
+* Coming to the Homeactivity,where user details are implemented.
+* It also containing logout button
+* code snippet for home activity is given below
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/Lab-2/Documentation/c2.6.JPG)
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/Lab-2/Documentation/c2.7.JPG)
+
+* Googleoauth class shown below.
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/Lab-2/Documentation/c2.8.JPG)
+
+### Output:
+
+* Main activity having login ,sign up and social logins Facebook and gmail.
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/Lab-2/Documentation/o2.1.JPG)
+
+* Normal login
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/Lab-2/Documentation/o2.2.JPG)
+
+* Welcome screen showing the user details
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/Lab-2/Documentation/o2.3.JPG)
+
+* Gmail login
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/Lab-2/Documentation/o2.4.JPG)
+
+* Redirecting to welcome screen with gmail login
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/Lab-2/Documentation/o2.5.JPG)
+
+* Facebook login 
+* Since password attempts are exceeded so it is showing error message otherwise it redirects to welcome page.
+
+![](https://github.com/lakshmanamettu/Web-Programming/blob/master/Lab-2/Documentation/o2.6.JPG)
+
+### Conclusion:
+* Hence Mean stack application as per the requirements has been completed
+* Also Implementation of android application using social login and signup with normal details has accomplished
+* Learnt real time database usage in web as well as android.
+
+
 
 
 
