@@ -185,7 +185,7 @@
 ### Conclusion:
 * Hence Mean stack application as per the requirements has been completed
 * Also Implementation of android application using social login and signup with normal details has accomplished
-* Learnt real time database usage in web as well as android.
+* Learnt real time database usage in web as well as in android.
 
 
 
